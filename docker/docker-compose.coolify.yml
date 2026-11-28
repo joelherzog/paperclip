@@ -37,7 +37,7 @@ services:
       # not a lone "/". Do not put SERVICE_FQDN_* into extra_hosts: Coolify
       # turns the port suffix into add-host "3100:host-gateway" and Docker fails.
       SERVICE_URL_PAPERCLIP_3100: ""
-      PAPERCLIP_PUBLIC_URL: ${SERVICE_URL_PAPERCLIP_3100}
+      PAPERCLIP_PUBLIC_URL: ${SERVICE_URL_PAPERCLIP}
       # Codex/ChatGPT in this container must not call the public HTTPS domain
       # (hairpin NAT / sandbox allowlist). Use the process listen address.
       PAPERCLIP_API_URL: http://127.0.0.1:3100
